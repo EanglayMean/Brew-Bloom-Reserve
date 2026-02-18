@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Brew Bloom Reserve: luxury coffee, artisan bakery, and fast Telegram ordering."
+    />
+    <title>Brew Bloom Coffee Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-signs" aria-hidden="true">
+      <span class="bg-sign s1">♡</span>
+      <span class="bg-sign s2">☕</span>
+      <span class="bg-sign s3">✦</span>
+      <span class="bg-sign s4">❤</span>
+      <span class="bg-sign s5">🥐</span>
+    </div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="top-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+    <header class="hero">
+      <nav class="nav">
+        <h1 class="brand">Brew Bloom Reserve</h1>
+        <div class="nav-actions">
+          <a href="#menu" class="nav-link">Menu</a>
+          <a
+            href="https://t.me/Eanglay_Mean"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-link"
+            >Order on Telegram</a
+          >
+          <a href="#place" class="nav-link nav-link-soft">Our Place</a>
+          <a href="#reviews" class="nav-link nav-link-soft">Client Reviews</a>
+        </div>
+      </nav>
+
+      <section class="hero-content">
+        <p class="vip-badge">VIP Coffee Lounge</p>
+        <p class="eyebrow">Freshly Roasted Daily</p>
+        <h2>
+          <span class="headline-line">Luxury Coffee</span>
+          <span class="headline-line accent">Artisan Bakery Experience</span>
+        </h2>
+        <p class="hero-lead">
+          Crafted espresso, signature pastries, and exclusive daily offers
+          for a premium coffee moment.
+        </p>
+        <p>
+          Elegant atmosphere, quick service, and one-click Telegram ordering
+          for your easiest coffee break.
+        </p>
+        <p class="mood-line">Made with love, served with joy, enjoyed together.</p>
+        <a href="#menu" class="cta">Explore Products</a>
+      </section>
+    </header>
+
+    <section class="promo-band">
+      <p>Happy Hour 3:00 PM-5:00 PM: Buy 1 Coffee, Get 2nd at 50% Off</p>
+      <p>Fresh Bakery Baked Every Morning</p>
+      <p>Free Wi-Fi + Cozy Workspace</p>
+    </section>
+
+    <main id="menu" class="menu-section">
+      <div class="section-head">
+        <h3>Featured Products</h3>
+        <div class="menu-tools">
+          <div class="filters" role="group" aria-label="Product filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="coffee">Coffee</button>
+            <button class="filter-btn" data-filter="bakery">Bakery</button>
+          </div>
+          <div class="search-sort">
+            <input
+              id="menuSearch"
+              class="menu-search"
+              type="search"
+              placeholder="Search products..."
+              aria-label="Search products"
+            />
+            <select id="priceSort" class="menu-sort" aria-label="Sort products by price">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A-Z</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <p id="emptyMenuState" class="empty-state" hidden>
+        No products found. Try another search.
+      </p>
+
+      <div class="product-grid">
+        <article class="card" data-category="coffee" data-name="Caramel Latte" data-price="1.49">
+          <img
+            src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80"
+            alt="Caramel latte coffee"
+            class="product-image"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer"
+          />
+          <span class="tag">-20%</span>
+          <h4>Caramel Latte</h4>
+          <p>Smooth espresso, steamed milk, and caramel drizzle.</p>
+          <div class="price-row">
+            <span class="new-price">$1.49</span>
+            <span class="old-price">$1.89</span>
+          </div>
+          <div class="mini-order">
+            <button class="qty-btn" data-action="dec" type="button" aria-label="Decrease quantity">-</button>
+            <input class="qty-input" type="number" min="1" max="99" value="1" aria-label="Quantity for Caramel Latte" />
+            <button class="qty-btn" data-action="inc" type="button" aria-label="Increase quantity">+</button>
+            <button class="order-item-btn" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="card" data-category="coffee" data-name="Mocha Bliss" data-price="1.79">
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+            alt="Mocha coffee cup"
+            class="product-image"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer"
+          />
+          <span class="tag">-15%</span>
+          <h4>Mocha Bliss</h4>
+          <p>Dark chocolate notes with creamy foam and cocoa dust.</p>
+          <div class="price-row">
+            <span class="new-price">$1.79</span>
+            <span class="old-price">$2.10</span>
+          </div>
+          <div class="mini-order">
+            <button class="qty-btn" data-action="dec" type="button" aria-label="Decrease quantity">-</button>
+            <input class="qty-input" type="number" min="1" max="99" value="1" aria-label="Quantity for Mocha Bliss" />
+            <button class="qty-btn" data-action="inc" type="button" aria-label="Increase quantity">+</button>
+            <button class="order-item-btn" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="card" data-category="coffee" data-name="Americano" data-price="2.49">
+          <img
+            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+            alt="Hot americano coffee"
+            class="product-image"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer"
+          />
+          <span class="tag">Deal</span>
+          <h4>Americano</h4>
+          <p>Bold shot of espresso topped with hot water.</p>
+          <div class="price-row">
+            <span class="new-price">$2.49</span>
+            <span class="old-price">$2.99</span>
+          </div>
+          <div class="mini-order">
+            <button class="qty-btn" data-action="dec" type="button" aria-label="Decrease quantity">-</button>
+            <input class="qty-input" type="number" min="1" max="99" value="1" aria-label="Quantity for Americano" />
+            <button class="qty-btn" data-action="inc" type="button" aria-label="Increase quantity">+</button>
+            <button class="order-item-btn" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="card" data-category="bakery" data-name="Butter Croissant" data-price="1.49">
+          <img
+            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80"
+            alt="Fresh butter croissant"
+            class="product-image"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer"
+          />
+          <span class="tag">-10%</span>
+          <h4>Butter Croissant</h4>
+          <p>Layered, golden pastry with rich buttery aroma.</p>
+          <div class="price-row">
+            <span class="new-price">$1.49</span>
+            <span class="old-price">$1.69</span>
+          </div>
+          <div class="mini-order">
+            <button class="qty-btn" data-action="dec" type="button" aria-label="Decrease quantity">-</button>
+            <input class="qty-input" type="number" min="1" max="99" value="1" aria-label="Quantity for Butter Croissant" />
+            <button class="qty-btn" data-action="inc" type="button" aria-label="Increase quantity">+</button>
+            <button class="order-item-btn" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="card" data-category="bakery" data-name="Blueberry Muffin" data-price="1.79">
+          <img
+            src="https://images.unsplash.com/photo-1604881991720-f91add269bed?auto=format&fit=crop&w=900&q=80"
+            alt="Blueberry muffin"
+            class="product-image"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer"
+          />
+          <span class="tag">-25%</span>
+          <h4>Blueberry Muffin</h4>
+          <p>Soft vanilla crumb packed with juicy blueberries.</p>
+          <div class="price-row">
+            <span class="new-price">$1.79</span>
+            <span class="old-price">$2.39</span>
+          </div>
+          <div class="mini-order">
+            <button class="qty-btn" data-action="dec" type="button" aria-label="Decrease quantity">-</button>
+            <input class="qty-input" type="number" min="1" max="99" value="1" aria-label="Quantity for Blueberry Muffin" />
+            <button class="qty-btn" data-action="inc" type="button" aria-label="Increase quantity">+</button>
+            <button class="order-item-btn" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="card" data-category="bakery" data-name="Chocolate Danish" data-price="2.49">
+          <img
+            src="https://images.unsplash.com/photo-1464306076886-da185f6a9d05?auto=format&fit=crop&w=900&q=80"
+            alt="Chocolate danish pastry"
+            class="product-image"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer"
+          />
+          <span class="tag">Combo</span>
+          <h4>Chocolate Danish</h4>
+          <p>Flaky twist pastry finished with dark chocolate glaze.</p>
+          <div class="price-row">
+            <span class="new-price">$2.49</span>
+            <span class="old-price">$2.99</span>
+          </div>
+          <div class="mini-order">
+            <button class="qty-btn" data-action="dec" type="button" aria-label="Decrease quantity">-</button>
+            <input class="qty-input" type="number" min="1" max="99" value="1" aria-label="Quantity for Chocolate Danish" />
+            <button class="qty-btn" data-action="inc" type="button" aria-label="Increase quantity">+</button>
+            <button class="order-item-btn" type="button">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+
+      <section class="cart-panel" aria-live="polite">
+        <h4>Mini Cart Summary</h4>
+        <div class="cart-stats">
+          <p>Total Items: <strong id="cartItemsCount">0</strong></p>
+          <p>Total Price: <strong id="cartTotalPrice">$0.00</strong></p>
+        </div>
+        <p id="cartPreview" class="cart-preview">No items in cart yet.</p>
+        <div class="cart-actions">
+          <button id="clearCart" class="copy-btn" type="button">Clear Cart</button>
+          <button id="sendCartTelegram" class="cta" type="button" disabled>
+            Send Order to Telegram
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <section class="place-section" id="place">
+      <h3>About Our Place</h3>
+      <p class="place-intro">
+        Brew Bloom is designed for meaningful moments, not only quick orders. It is a warm place to relax, meet friends, work quietly, and enjoy fresh coffee with handmade bakery every day.
+      </p>
+      <div class="place-grid">
+        <article class="place-card">
+          <h4>Atmosphere</h4>
+          <p>Natural light, cozy seating, soft music, and clean modern interior for comfort and focus.</p>
+        </article>
+        <article class="place-card">
+          <h4>Location & Hours</h4>
+          <p>Downtown area, easy parking nearby. Open daily from 7:00 AM to 9:00 PM.</p>
+        </article>
+        <article class="place-card">
+          <h4>Services</h4>
+          <p>Free Wi-Fi, takeaway, dine-in, and friendly staff ready to recommend your best combo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="love-section" id="story">
+      <h3>Why Clients Love Brew Bloom</h3>
+      <div class="love-grid">
+        <article class="love-card">
+          <h4>Speedy Service</h4>
+          <p>Average wait time under 4 minutes, even during morning rush.</p>
+        </article>
+        <article class="love-card">
+          <h4>Premium Beans</h4>
+          <p>Single-origin beans roasted for balanced aroma and smooth finish.</p>
+        </article>
+        <article class="love-card">
+          <h4>Daily Value Deals</h4>
+          <p>Stack menu discounts with combo offers for better savings.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+      <div class="section-head">
+        <h3>Client Reviews</h3>
+      </div>
+      <div class="review-grid">
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <p>"Best latte in the area and the croissant is always fresh."</p>
+          <h4>Anna M.</h4>
+        </article>
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <p>"Modern vibe, fast service, and the discounts are actually good."</p>
+          <h4>James T.</h4>
+        </article>
+        <article class="review-card">
+          <p class="stars">★★★★☆</p>
+          <p>"Perfect for quick meetings. Coffee + bakery combo is my favorite."</p>
+          <h4>Sophia R.</h4>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <h3>Ready to Taste Something Great?</h3>
+      <p>Visit today and get extra 5% off your first combo order.</p>
+      <a
+        href="https://t.me/Eanglay_Mean"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="cta"
+        >Order on Telegram</a
+      >
+    </section>
+
+    <section class="order-section" id="order">
+      <h3>Easy Order for Customers</h3>
+      <p>Send us your menu item and quantity on Telegram. We confirm fast.</p>
+      <div class="order-actions">
+        <a
+          href="https://t.me/Eanglay_Mean"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cta"
+          >Open Telegram Chat</a
+        >
+        <button id="copyTelegram" class="copy-btn" type="button">Copy @Eanglay_Mean</button>
+      </div>
+      <p id="copyStatus" class="copy-status" aria-live="polite"></p>
+    </section>
+
+    <footer class="footer">
+      <p>Open Daily • 7:00 AM - 9:00 PM</p>
+      <p>Today Special: Any coffee + bakery combo gets extra 5% off.</p>
+      <p>
+        Order Telegram:
+        <a href="https://t.me/Eanglay_Mean" target="_blank" rel="noopener noreferrer"
+          >@Eanglay_Mean</a
+        >
+      </p>
+    </footer>
+
+    <a
+      href="https://t.me/Eanglay_Mean"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="quick-order"
+      aria-label="Quick order on Telegram"
+      >Order via Telegram</a
+    >
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
